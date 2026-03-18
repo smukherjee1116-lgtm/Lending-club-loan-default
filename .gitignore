@@ -1,0 +1,63 @@
+# ========================
+# Data Files
+# ========================
+*.csv
+*.xlsx
+*.json
+*.parquet
+data/
+datasets/
+archive/
+
+# ========================
+# Python
+# ========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ========================
+# Virtual Environments
+# ========================
+venv/
+env/
+.env
+.venv/
+
+# ========================
+# Jupyter Notebook
+# ========================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ========================
+# IDE / OS
+# ========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ========================
+# Model Files (can be large)
+# ========================
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+models/
+
+# ========================
+# Logs & Outputs
+# ========================
+*.log
+logs/
+outputs/
